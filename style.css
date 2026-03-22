@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: #060606; 
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace; 
+    color: lawngreen;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 0.5rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &.shuffling {
+        color: #fff; 
+        text-shadow: 
+            0 0 10px lawngreen,
+            0 0 20px lawngreen,
+            0 0 40px green;
+        filter: brightness(1.2);
+    }
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
